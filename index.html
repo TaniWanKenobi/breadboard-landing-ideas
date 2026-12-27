@@ -2,6 +2,7 @@
 <html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Breadboard landing pages</title>
 <meta name="claude:search" content="Working landing page designs for Breadboard, a Hack Club program. Each design runs live: wire the board, play the Arduino simulator, press the buttons, drag the parts. Step through them or pick one from a grid. White with red accents. Also: design options, prototypes, page variants.">
+<meta property="og:title" content="Breadboard landing pages"><meta property="og:description" content="27 working designs. Wire the board, play the simulator, drag the parts."><meta property="og:image" content="https://taniwankenobi.github.io/breadboard-landing-ideas/preview/color-buttons.jpg"><meta property="og:url" content="https://taniwankenobi.github.io/breadboard-landing-ideas/"><meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face{font-family:Phantom;src:url(PhantomSans-Regular.woff2);font-weight:400}
 @font-face{font-family:Phantom;src:url(PhantomSans-Bold.woff2);font-weight:700}
@@ -26,6 +27,8 @@ ul{list-style:none;padding:0;margin-top:18px;display:grid;grid-template-columns:
 li button{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 li img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;box-shadow:0 0 0 1px #0002,0 20px 30px -22px #0008;margin-bottom:12px}
 strong{display:block;font-size:20px;letter-spacing:-.02em}
+li a{display:inline-block;padding:10px 0;color:#bd0f32;font-weight:700;text-underline-offset:4px}
+li a:focus-visible{outline:3px solid #bd0f32}
 li button:hover strong{color:#bd0f32}
 @media(max-width:480px){header{padding:8px 10px;gap:6px}header button{padding:0 11px;font-size:16px}h1{font-size:17px}}
 </style></head><body>
@@ -41,21 +44,21 @@ const groups = [
     "id": "color-buttons",
     "name": "Color buttons",
     "about": "The original board, colored pushbuttons and wires, and boxy buttons.",
-    "src": "new-colors.html",
+    "src": "color-buttons.html",
     "pic": "small/e-colors.webp"
    },
    {
     "id": "red-only",
     "name": "Red only",
     "about": "The same page with plain red and black buttons.",
-    "src": "new-side.html",
+    "src": "red-only.html",
     "pic": "small/e-side.webp"
    },
    {
     "id": "earlier-draft",
     "name": "Earlier draft",
     "about": "The draft the others started from.",
-    "src": "old-next.html",
+    "src": "earlier-draft.html",
     "pic": "small/l-next.webp"
    }
   ]
@@ -67,28 +70,28 @@ const groups = [
     "id": "3d-board",
     "name": "3D board",
     "about": "A 3D board. Press its button, or click two holes to add a wire.",
-    "src": "new-3d.html",
+    "src": "3d-board.html",
     "pic": "small/e-3d.webp"
    },
    {
     "id": "drawn",
     "name": "Drawn",
     "about": "The board in flat shapes, across the whole screen.",
-    "src": "new-drawn.html",
+    "src": "drawn.html",
     "pic": "small/e-drawn.webp"
    },
    {
     "id": "photo",
     "name": "Photo",
     "about": "A photo of the board. Click the LED to switch it.",
-    "src": "new-photo.html",
+    "src": "photo.html",
     "pic": "small/e-photo.webp"
    },
    {
     "id": "type",
     "name": "Type",
     "about": "Drag the parts out of the headline.",
-    "src": "new-type.html",
+    "src": "type.html",
     "pic": "small/e-type.webp"
    }
   ]
@@ -100,35 +103,35 @@ const groups = [
     "id": "toy",
     "name": "Toy",
     "about": "A breadboard creature you can knock over.",
-    "src": "free/toy/index.html",
+    "src": "toy.html",
     "pic": "small/f-toy.webp"
    },
    {
     "id": "print",
     "name": "Print",
     "about": "A poster of a wired-up lobster.",
-    "src": "free/print/index.html",
+    "src": "print.html",
     "pic": "small/f-print.webp"
    },
    {
     "id": "film",
     "name": "Film",
     "about": "One LED at sunset.",
-    "src": "free/film/index.html",
+    "src": "film.html",
     "pic": "small/f-film.webp"
    },
    {
     "id": "place",
     "name": "Place",
     "about": "A swimming pool built from parts.",
-    "src": "free/place/index.html",
+    "src": "place.html",
     "pic": "small/f-place.webp"
    },
    {
     "id": "alive",
     "name": "Alive",
     "about": "A still life that plays music.",
-    "src": "free/alive/index.html",
+    "src": "alive.html",
     "pic": "small/f-alive.webp"
    }
   ]
@@ -140,42 +143,42 @@ const groups = [
     "id": "skyline",
     "name": "Skyline",
     "about": "Parts standing in front of the headline.",
-    "src": "hero/skyline/index.html",
+    "src": "skyline.html",
     "pic": "small/h-skyline.webp"
    },
    {
     "id": "drawn-and-real",
     "name": "Drawn and real",
     "about": "Half drawing, half built.",
-    "src": "hero/drawn-real/index.html",
+    "src": "drawn-and-real.html",
     "pic": "small/h-drawn-real.webp"
    },
    {
     "id": "wired",
     "name": "Wired",
     "about": "The 3D board above grew out of this one.",
-    "src": "hero/wired/index.html",
+    "src": "wired.html",
     "pic": "small/h-wired.webp"
    },
    {
     "id": "kit-laid-out",
     "name": "Kit laid out",
     "about": "Every part in the kit on green.",
-    "src": "hero/kit-laid-out/index.html",
+    "src": "kit-laid-out.html",
     "pic": "small/h-kit-laid-out.webp"
    },
    {
     "id": "lens",
     "name": "Lens",
     "about": "The headline seen through an LED.",
-    "src": "hero/lens/index.html",
+    "src": "lens.html",
     "pic": "small/h-lens.webp"
    },
    {
     "id": "first-try",
     "name": "First try",
     "about": "All red, with one white LED.",
-    "src": "hero/v1/index.html",
+    "src": "first-try.html",
     "pic": "small/h-v1.webp"
    }
   ]
@@ -187,63 +190,63 @@ const groups = [
     "id": "original",
     "name": "Original",
     "about": "The page as it was.",
-    "src": "old-og.html",
+    "src": "original.html",
     "pic": "small/l-og.webp"
    },
    {
     "id": "with-canvas",
     "name": "With canvas",
     "about": "The board beside the headline.",
-    "src": "old-canvas.html",
+    "src": "with-canvas.html",
     "pic": "small/l-canvas.webp"
    },
    {
     "id": "preview-1",
     "name": "Preview 1",
     "about": "Photo beside the headline.",
-    "src": "old-v1.html",
+    "src": "preview-1.html",
     "pic": "small/l-v1.webp"
    },
    {
     "id": "preview-2",
     "name": "Preview 2",
     "about": "Leads with the prizes.",
-    "src": "old-v2.html",
+    "src": "preview-2.html",
     "pic": "small/l-v2.webp"
    },
    {
     "id": "preview-3",
     "name": "Preview 3",
     "about": "Finish a small circuit yourself.",
-    "src": "old-v3.html",
+    "src": "preview-3.html",
     "pic": "small/l-v3.webp"
    },
    {
     "id": "preview-4",
     "name": "Preview 4",
     "about": "Plain, mostly words.",
-    "src": "old-c.html",
+    "src": "preview-4.html",
     "pic": "small/l-c.webp"
    },
    {
     "id": "preview-5",
     "name": "Preview 5",
     "about": "The board first, then the email box.",
-    "src": "old-d.html",
+    "src": "preview-5.html",
     "pic": "small/l-d.webp"
    },
    {
     "id": "simulator",
     "name": "Simulator",
     "about": "One big board to wire.",
-    "src": "old-sim.html",
+    "src": "simulator.html",
     "pic": "small/l-sim.webp"
    },
    {
     "id": "original-in-the-art-s-colors",
     "name": "Original in the art’s colors",
     "about": "The original on cream with a bit of purple.",
-    "src": "old-purple.html",
+    "src": "original-in-the-art-s-colors.html",
     "pic": "small/l-purple.webp"
    }
   ]
@@ -291,7 +294,9 @@ for (const g of groups) {
     name.textContent = page.name; about.textContent = page.about;
     b.type = "button"; b.append(img, name, about);
     b.onclick = () => show(pages.indexOf(page), true);
-    li.append(b); ul.append(li);
+    const link = document.createElement("a");
+    link.href = page.id; link.textContent = "Open on its own"; link.setAttribute("aria-label", "Open " + page.name + " on its own");
+    li.append(b, link); ul.append(li);
   }
   all.append(h, ul);
 }

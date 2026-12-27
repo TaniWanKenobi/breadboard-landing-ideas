@@ -1,0 +1,27 @@
+/* The whole palette: pale grey world, one red, near-black. One typeface, two sizes. */
+:root { --world: #e4e6e8; --red: #bd0f32; --ink: #161616; --edge: clamp(24px, 3.4vw, 72px); }
+@font-face { font-family: Phantom; src: url(../kit/phantom-bold.woff2) format("woff2"); font-weight: 700; font-display: block; }
+* { box-sizing: border-box; margin: 0; }
+html, body { background: var(--world); }
+body { font: 700 clamp(18px, 1.45vw, 26px)/1.35 Phantom, system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+.hero { position: relative; height: 100svh; min-height: 560px; overflow: hidden; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .5s; }
+.lit canvas { opacity: 1; }
+h1 { position: absolute; left: var(--edge); --size: min(14.1vw, 25.4svh); top: calc(72.4svh - 2.27 * var(--size)); font-size: var(--size); line-height: .9; letter-spacing: -.032em; color: var(--red); white-space: nowrap; }
+h1 > span { display: block; }
+p { position: absolute; left: var(--edge); top: 5svh; width: min(44em, 68vw); text-wrap: balance; }
+a { position: absolute; right: var(--edge); top: 5svh; padding: .85em 1.5em; background: var(--ink); color: var(--world); text-decoration: none;
+  border-radius: 2px; } /* Not only looks: Chrome cuts a mirrored hole in the canvas behind a large square-cornered opaque box. */
+a:hover { background: var(--world); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+/* Once the 3D is up the headline is printed on the sky, behind the parts. This copy stays for screen readers and selection. */
+h1 b { font-weight: inherit; }
+.printed h1 { color: transparent; }
+.printed ::selection { background: rgb(22 22 22 / .2); }
+/* Phone: words, then four stacked lines, then two giants. The button waits at the thumb. */
+@media (max-aspect-ratio: 17/20) {
+  p { top: 3svh; width: auto; right: var(--edge); font-size: clamp(16px, 4.4vw, 22px); text-wrap: pretty; }
+  h1 { --size: min(23.5vw, 10.9svh); top: max(3svh + min(26vw, 140px), 54.1svh - 3.45 * var(--size)); }
+  h1 b { display: block; font-weight: inherit; }
+  a { top: auto; bottom: 3svh; left: var(--edge); text-align: center; }
+}

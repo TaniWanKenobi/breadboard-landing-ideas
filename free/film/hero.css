@@ -1,0 +1,25 @@
+@font-face { font-family: Smokum; src: url(assets/smokum.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Franklin; src: url(assets/libre.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { background: #1a0f0a; color: #f6e3bd; font: 500 17px/1.5 Franklin, "Franklin Gothic Medium", Arial, sans-serif; }
+.film { position: relative; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden; background: #1a0f0a url(assets/still.jpg) 50% 100% / cover; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+canvas.on { opacity: 1; transition: opacity .5s; }
+.flat canvas, .flat .spot, .flat .cc { display: none; }
+h1 { position: absolute; left: 3.6vw; top: 3.5vh; font: 400 min(9.6vw, calc((100svh - 262px) / 3.75))/.9 Smokum, Rockwell, serif; letter-spacing: -.005em; pointer-events: none; }
+h1 span { display: block; }
+.copy { position: absolute; left: 3.8vw; bottom: 5.5vh; width: min(37em, 45vw); text-shadow: 0 0 14px #1a0f0acc; }
+.lead { font: 400 clamp(26px, 2.25vw, 40px)/1.1 Smokum, Rockwell, serif; margin-bottom: 7px; }
+.copy a { display: inline-block; margin-top: 14px; font: 400 34px/1 Smokum, Rockwell, serif; color: #1c0d07; background: #f6e3bd; padding: 9px 20px 11px; text-decoration: none; text-shadow: none; }
+.copy a:hover { background: #e2301c; color: #fff; }
+.cc { position: absolute; right: 3.6vw; bottom: 5.5vh; }
+.spot { position: absolute; background: none; border: 0; padding: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid #f6e3bd; outline-offset: 4px; }
+@media (max-aspect-ratio: 4/5) {
+  .film { min-height: 700px; background-image: url(assets/still-tall.jpg); }
+  h1 { left: 20px; top: 20px; font-size: min(19.4vw, 11vh); line-height: .88; }
+  .copy { left: 20px; right: 20px; bottom: 20px; width: auto; font-size: 15.5px; line-height: 1.42; }
+  .copy a { display: block; text-align: center; }
+  .lead { font-size: min(25px, 6.35vw); }
+  .cc { left: 20px; right: auto; bottom: 292px; font-size: 14px; }
+}

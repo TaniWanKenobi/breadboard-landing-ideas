@@ -1,0 +1,1 @@
+import{a as o}from"./c-P5OXEIZE.js";import{b as r}from"./c-XPTYE3DR.js";import{c as i,d as n}from"./c-K3JTCIIM.js";n();var a=i(r());function l({className:s=""}){return(0,a.jsx)("div",{className:`w-full min-w-0 [&_canvas]:!min-w-0 ${s}`,children:(0,a.jsx)(o,{})})}export{l as a};

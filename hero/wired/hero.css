@@ -1,0 +1,19 @@
+/* White boards, red wire, near-black ink. One typeface, two sizes. */
+:root { --white: #fff; --red: #bd0f32; --ink: #161616; }
+@font-face { font-family: Phantom; src: url(../kit/phantom-bold.woff2) format("woff2"); font-weight: 700; font-display: block; }
+* { box-sizing: border-box; margin: 0; }
+html, body { background: var(--white); }
+body { font: 700 var(--small, 20px)/1.35 Phantom, system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+.hero { position: relative; height: 100svh; min-height: 540px; overflow: hidden; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .5s; }
+.lit canvas { opacity: 1; }
+/* main.js sets these from the scene, so the words land on the turned-over board and the link on the chip. */
+.words { position: absolute; left: var(--x, 6vw); top: var(--y, 30svh); width: var(--w, min(860px, 88vw)); height: var(--h, auto); display: flex; flex-direction: column; justify-content: center; }
+h1 { font-size: var(--big, clamp(32px, 6vw, 72px)); line-height: 1; letter-spacing: -.03em; }
+p { margin-top: .9em; max-width: 40em; text-wrap: pretty; }
+a { position: absolute; left: var(--ax, 6vw); top: var(--ay, 75svh); width: var(--aw, 260px); height: var(--ah, 60px); display: grid; place-items: center; background: var(--ink); color: var(--white); text-decoration: none; white-space: nowrap; }
+a:focus-visible { outline: 3px solid var(--red); outline-offset: 5px; }
+/* With the 3D up, the ink is printed on the plastic and the chip is the button. */
+.lit a { background: none; }
+.lit :is(h1, p) { color: transparent; }
+.lit ::selection { background: rgb(189 15 50 / .25); }

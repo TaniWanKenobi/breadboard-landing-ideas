@@ -13,6 +13,7 @@ Built files only. All of them: https://taniwankenobi.github.io/breadboard-landin
 - [Print](https://taniwankenobi.github.io/breadboard-landing-ideas/print): A poster of a wired-up lobster.
 - [Film](https://taniwankenobi.github.io/breadboard-landing-ideas/film): One LED at sunset.
 - [Place](https://taniwankenobi.github.io/breadboard-landing-ideas/place): A swimming pool built from parts.
+- [Place v2](https://taniwankenobi.github.io/breadboard-landing-ideas/place-v2): Place with a clearer headline, the offer right under it, and an LED that lights itself.
 - [Alive](https://taniwankenobi.github.io/breadboard-landing-ideas/alive): A still life that plays music.
 - [Skyline](https://taniwankenobi.github.io/breadboard-landing-ideas/skyline): Parts standing in front of the headline.
 - [Drawn and real](https://taniwankenobi.github.io/breadboard-landing-ideas/drawn-and-real): Half drawing, half built.

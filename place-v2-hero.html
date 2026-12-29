@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><base href="free/place-v2/"><title>Place v2 · Breadboard landing page</title><meta property="og:title" content="Place v2 · Breadboard landing page"><meta property="og:description" content="Place with a clearer headline, the offer right under it, and an LED that lights itself."><meta property="og:image" content="https://taniwankenobi.github.io/breadboard-landing-ideas/preview/place-v2.jpg"><meta property="og:url" content="https://taniwankenobi.github.io/breadboard-landing-ideas/place-v2"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Breadboard is a free way for teenagers to start building electronics, run by the nonprofit Hack Club.">
+<link rel="preload" href="assets/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="hero.css">
+</head>
+<body>
+<main class="hall">
+  <div class="stage">
+    <picture><source media="(max-aspect-ratio: 4/5)" srcset="assets/phone-still.webp"><img class="still" src="assets/wide-still.webp" alt="An empty indoor swimming bath built like a giant breadboard. A chip bridges the pool, a resistor lies on the deck, and LEDs three storeys high stand on their legs in the sun."></picture>
+    <canvas aria-hidden="true"></canvas>
+    <h1><span>Learn electronics</span> <span>in the shallow end</span></h1>
+    <section class="lead">
+      <p>Breadboard is free for teens 13 to 18. <span>Design a circuit, we mail you the kit.</span></p>
+      <a href="https://breadboard.hackclub.com/get-started">Start designing</a>
+    </section>
+    <section class="notice">
+      <h2>Breadboard</h2>
+      <p>Wire it and code it in your browser. Once it’s approved, Hack Club, a nonprofit, mails you the Arduino or ESP32 kit.</p>
+      <p><b>Beginners welcome.</b></p>
+      <p class="hint">The LEDs work. Press one.</p>
+    </section>
+    <button class="lamp" data-k="0" aria-pressed="false" aria-label="Red LED"></button>
+    <button class="lamp" data-k="1" aria-pressed="false" aria-label="Yellow LED"></button>
+    <button class="lamp" data-k="2" aria-pressed="false" aria-label="Green LED"></button>
+  </div>
+</main>
+<script type="module" src="hero.js"></script>
+<script src="../../links.js"></script></body>
+</html>

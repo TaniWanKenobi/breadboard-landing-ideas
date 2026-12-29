@@ -1,0 +1,43 @@
+@font-face { font-family: Dela; src: url(assets/dela.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Overpass; src: url(assets/overpass.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+html, body { background: #d8cfb9; }
+.hall { position: relative; height: var(--h); overflow: hidden; --h: max(610px, min(100svh, 76.3vw)); --sw: max(100vw, var(--h) * 1.7778); --sh: calc(var(--sw) * .5625); --u: calc(var(--sw) / 1440); }
+/* The stage always has the photograph's shape and covers the window; everything on it is placed in per cent of the photograph. */
+.stage { position: absolute; width: var(--sw); height: var(--sh); left: max((100vw - var(--sw)) * .5, var(--sw) * -.018); top: calc((var(--h) - var(--sh)) * .5); }
+.still, canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+canvas { opacity: 0; } .live canvas { opacity: 1; }
+/* The headline is painted on the far wall in the picture. This copy sits exactly over it for screen readers and selection. */
+h1 { position: absolute; left: 20.1%; top: 16.8%; width: 56%; height: 21%; font: 400 calc(var(--u) * 84)/1.05 Dela, sans-serif; color: transparent; }
+h1 span { display: block; white-space: nowrap; }
+.lamp { position: absolute; border: 0; background: none; padding: 0; cursor: pointer; border-radius: 50% 50% 8% 8% / 34% 34% 4% 4%; -webkit-tap-highlight-color: transparent; }
+.lamp:focus-visible { outline: 4px solid #0d3f33; outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
+.notice { position: absolute; z-index: 1; color: #04261d; font: 500 calc(var(--u) * 16.4)/1.32 Overpass, sans-serif; padding: calc(var(--u) * 20) calc(var(--u) * 22) 0 calc(var(--u) * 30); transition: color .9s; }
+.notice h2 { font: 400 calc(var(--u) * 37)/1 Dela, sans-serif; margin-bottom: calc(var(--u) * 11); }
+.notice p { margin-bottom: calc(var(--u) * 8); }
+.hint { font-weight: 800; }
+/* The offer, right under the headline. Real text, not part of the picture, so it stays sharp. */
+.lead { position: absolute; z-index: 2; left: 18%; width: 60.4%; top: 38.5%; text-align: center; color: #04261d; font: 800 max(18px, calc(var(--u) * 25))/1.22 Overpass, sans-serif; transition: color .9s; }
+.lead span { display: block; }
+.lead a { display: inline-block; margin-top: calc(var(--u) * 10); font-size: max(17px, calc(var(--u) * 20)); line-height: 1; color: #fff; background: #b0201a; padding: .8em 1.3em .64em; text-decoration: none; white-space: nowrap; transition: background .9s, color .9s; }
+.lead a:hover { background: #0b3a2e; }
+.lead a:focus-visible { outline: 3px solid #04261d; outline-offset: 3px; }
+.live.dusk .notice, .live.dusk .lead { color: #fff3dc; }
+.live.dusk .lead p { text-shadow: 0 0 .5em #04261dcc, 0 0 .2em #04261d99; }
+.live.dusk .lead a { background: #fff3dc; color: #04261d; }
+.live.dusk .lead a:hover { background: #0b3a2e; color: #fff3dc; }
+.live.dusk .lead a:focus-visible { outline-color: #fff3dc; }
+.live.dusk .lamp:focus-visible { outline-color: #fff; }
+@media (max-aspect-ratio: 4/5) {
+  .hall { --h: max(100svh, 100vw * 1.795); --sw: max(100vw, var(--h) * .4621); --sh: calc(var(--sw) * 2.1641); --u: calc(var(--sw) / 390); }
+  .stage { left: calc((100vw - var(--sw)) * .5); top: calc(var(--h) - var(--sh)); }
+  h1 { left: 10%; top: 19.5%; width: 80%; height: 13%; font-size: calc(var(--u) * 40); }
+  /* On a phone the offer and the button sit on the board, near the thumb. */
+  .lead { left: 9%; width: 82%; top: 70%; text-align: left; font-size: calc(var(--u) * 17.4); line-height: 1.26; }
+  .lead a { display: block; text-align: center; font-size: calc(var(--u) * 20); }
+  .notice { font-size: calc(var(--u) * 15.6); padding: calc(var(--u) * 134) calc(var(--u) * 18) 0; }
+  .notice p:nth-of-type(n + 2) { margin-bottom: 0; }
+  .notice h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+/* No WebGL: a still photograph, so no lamps to press. */
+.hall:not(.live) .lamp, .hall:not(.live) .hint { visibility: hidden; }

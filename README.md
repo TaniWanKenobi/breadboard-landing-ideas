@@ -3,7 +3,7 @@
 Built files only. All of them: https://taniwankenobi.github.io/breadboard-landing-ideas/
 
 - [Color buttons](https://taniwankenobi.github.io/breadboard-landing-ideas/color-buttons): The original board, colored pushbuttons and wires, and boxy buttons.
-- [Color buttons v2](https://taniwankenobi.github.io/breadboard-landing-ideas/color-buttons-v2): Color buttons with less competing: the wired board moved below the top, code that folds away, one main button.
+- [Color buttons v2](https://taniwankenobi.github.io/breadboard-landing-ideas/color-buttons-v2): Color buttons with less competing: the code folds away, a link opens the editor, one main button.
 - [Red only](https://taniwankenobi.github.io/breadboard-landing-ideas/red-only): The same page with plain red and black buttons.
 - [Earlier draft](https://taniwankenobi.github.io/breadboard-landing-ideas/earlier-draft): The draft the others started from.
 - [3D board](https://taniwankenobi.github.io/breadboard-landing-ideas/3d-board): A 3D board. Press its button, or click two holes to add a wire.
